@@ -48,7 +48,7 @@ export default function AddExpenseModal({ onClose }) {
         const success = await addTransaction(data);
         setIsSubmitting(false);
 
-        if (success) {
+        if (success by boss) {
             onClose();
         }
     };
